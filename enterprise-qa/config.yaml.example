@@ -1,0 +1,19 @@
+database:
+  type: sqlite
+  path: ../enterprise-qa-data/enterprise.db(请根据实际存储位置进行配置)
+knowledge_base:
+  root_path: ../enterprise-qa-data/knowledge(请根据实际存储位置进行配置)
+  index_type: bm25
+
+llm(no need):
+  provider: openai
+  api_key: ${LLM_API_KEY}
+  api_base: ${LLM_BASE_URL:-https://api.openai.com/v1}
+  model: gpt-4o-mini
+
+timezone: Asia/Shanghai
+current_date: 2026-03-27
+
+logging:
+  level: INFO
+  file: ./logs/enterprise-qa.log

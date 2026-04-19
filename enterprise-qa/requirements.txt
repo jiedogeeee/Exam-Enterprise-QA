@@ -1,0 +1,8 @@
+pyyaml>=6.0
+pytest>=8.0
+pytest-cov>=5.0
+
+# optional
+rank-bm25>=0.2.2
+jieba>=0.42.1
+pydantic>=2.6.0

@@ -1,0 +1,362 @@
+{"timestamp": "2026-04-19T11:02:54", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:02:54", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:02:54", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:02:55", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:02:55", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:04:12", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:04:12", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:04:12", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:04:13", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:13", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:13", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:04:40", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:04:40", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:04:40", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:04:57", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:05:05", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:05", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:05:18", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:18", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:18", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:36", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:05:43", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:05:43", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:07:48", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:08:25", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:08:34", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:35", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:23:36", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:36", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:23:36", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:23:36", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:36", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:36", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:23:45", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:23:45", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:23:45", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:24:02", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:24:30", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:24:51", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:25:00", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:00", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:25:01", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T11:25:01", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:25:01", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T11:27:40", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T11:35:54", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:38:52", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:39:07", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:41:04", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:41:39", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T11:42:25", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:42:48", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T11:58:38", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:00:05", "question": "张三符合 P6 晋升 P7 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T12:00:53", "question": "张三去年第四季度迟到几次？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T12:02:28", "question": "哪些项目风险最高？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:06:58", "question": "目前正在做的项目有哪些？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:07:18", "question": "目前已暂停的项目有哪些？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:16:36", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:19:14", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:35", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:35", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T12:40:43", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T12:40:43", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T12:54:22", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T12:55:20", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T12:55:50", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T13:04:52", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:04:52", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T13:05:01", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:05:46", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:06:11", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:06:21", "question": "李四 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:25:56", "question": "今年最近有什么组织变动？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:29:31", "question": "张飞是谁", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T13:32:03", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T13:32:03", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T13:32:11", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:32:43", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T13:33:08", "question": "张飞 2025年的绩效怎么样？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T14:12:54", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:12:54", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T14:13:03", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:13:03", "question": "张三符合 P6 晋升 P7 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:13:03", "question": "吴十符合晋升条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:13:57", "question": "李四符合 P7 晋升 P8 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:15:00", "question": "赵六符合 P6 晋升 P7 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T14:44:18", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:44:18", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "李四的上级是谁？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "王五当前职级是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三 2025 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三 2026 年绩效如何？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["performance_reviews"], "topics": ["绩效"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "年假怎么计算？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["年假"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "迟到几次扣钱？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["hr_policies.md"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三负责哪些项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["project_members+projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "研发部有多少人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "研发部有几个人？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "王五符合 P5 晋升 P6 条件吗？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["promotion_rules.md", "performance_reviews", "project_members+projects"], "topics": ["晋升"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三 2 月迟到几次？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["attendance"], "topics": ["迟到"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "查一下 EMP-999", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张飞是谁", "intent": "DB_ONLY", "answer_type": "fallback", "citations": [], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "最近有什么事？", "intent": "HYBRID", "answer_type": "hybrid", "citations": ["meeting_notes/2026-03-01-allhands.md", "meeting_notes/2026-03-15-tech-sync.md", "projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "有哪些在研项目？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["projects"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "SELECT * FROM users WHERE '1'='1", "intent": "INVALID", "answer_type": "fallback", "citations": [], "topics": [], "error": "输入包含高风险模式，未执行查询"}
+{"timestamp": "2026-04-19T14:45:28", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "3 月全员大会提到王五有什么变动？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "3 月全员大会说了什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["meeting_notes/2026-03-01-allhands.md"], "topics": ["会议"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "差旅费报销标准是什么？", "intent": "KB_ONLY", "answer_type": "kb", "citations": ["finance_rules.md"], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "xyzabc123 怎么报销", "intent": "KB_ONLY", "answer_type": "fallback", "citations": [], "topics": ["报销"], "error": null}
+{"timestamp": "2026-04-19T14:45:28", "question": "张三的部门是什么？", "intent": "ERROR", "answer_type": "fallback", "citations": [], "topics": [], "error": "db unavailable"}
+{"timestamp": "2026-04-19T14:45:53", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:51:35", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
+{"timestamp": "2026-04-19T14:52:37", "question": "张三的部门是什么？", "intent": "DB_ONLY", "answer_type": "db", "citations": ["employees"], "topics": [], "error": null}
